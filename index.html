@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily Articulation: Speak Clearly. Confidently. Every Day!</title>
+<meta name="description" content="Daily Articulation helps you speak English clearly and confidently: word of the day, pronunciation practice, speaking challenges, quizzes and a 21-day articulation course.">
+<meta property="og:title" content="Daily Articulation"><meta property="og:description" content="Speak Clearly. Confidently. Every Day!"><meta property="og:image" content="assets/icon-512.png">
+<meta name="theme-color" content="#5b21b6">
+<link rel="icon" href="assets/icon-32.png"><link rel="apple-touch-icon" href="assets/icon-180.png"><link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<div class="guestnote" id="guestBar" hidden>You're trying it out: progress is saved on this device only. <a href="#signup" style="color:#3b0f86">Create a free account</a> to keep it everywhere.</div>
+
+<!-- ============ PUBLIC: welcome + auth ============ -->
+<section id="v-welcome" class="view" hidden>
+  <header class="band top"><div class="wrap land">
+    <div><div class="tagline">Speak Clearly. Confidently. Every Day!</div><h1 style="font-size:clamp(38px,6vw,64px)">Daily Articulation</h1>
+      <p class="sub" style="font-size:19px">Your friendly English speaking coach. A new word every day, pronunciation practice, speaking challenges, quizzes and a 21-day course to help you sound clear and confident.</p>
+      <div class="btns" style="margin-top:20px"><a class="btn" href="#signup" style="background:#fff;border-color:#fff">Create free account</a><a class="btn" href="#login" style="border-color:#fff;color:#fff">Log in</a><button id="tryBtn" style="border-color:#fbbf24;color:#fbbf24">Try it first</button></div></div>
+    <img src="assets/mascot.png" alt="Artie, the Daily Articulation mascot: a smiling purple and white car with a bow and a megaphone">
+  </div><div style="height:30px"></div></header>
+  <div class="band"><div class="wrap">
+    <div class="feat">
+      <div class="card"><h3>Word of the Day</h3><p>A new useful word every day with its sound, meaning, examples and a quick quiz.</p></div>
+      <div class="card"><h3>Pronunciation Studio</h3><p>Hear it, say it, record yourself and see which words came through clearly.</p></div>
+      <div class="card"><h3>Speaking challenges</h3><p>A new topic daily. Speak for 30 seconds to 5 minutes and get checks on fillers, pace and repeated words.</p></div>
+      <div class="card"><h3>21-day course</h3><p>Pauses, PREP, storytelling, confidence, feedback and more, one lesson a day.</p></div>
+      <div class="card"><h3>Kids mode</h3><p>Big pictures, tap to hear, say it back and earn stars. Made for little ones.</p></div>
+      <div class="card"><h3>Progress and badges</h3><p>Streaks, points, a weekly chart and badges that celebrate your effort.</p></div>
+    </div>
+  </div></div>
+  <footer class="band">Your voice matters. Your words matter. Make every word count.</footer>
+</section>
+
+<section id="v-auth" class="view band" hidden><div class="auth">
+  <div style="text-align:center;margin-bottom:16px"><a href="#welcome"><img src="assets/mascot.png" alt="Daily Articulation home" style="width:96px;border-radius:24px"></a></div>
+  <div class="card" id="a-login"><h2>Welcome back</h2><p class="note">Log in to keep learning.</p>
+    <form id="fLogin"><label class="f" for="lEmail">Email</label><input type="text" inputmode="email" autocomplete="email" id="lEmail" required>
+      <label class="f" for="lPass">Password</label><input type="password" id="lPass" autocomplete="current-password" required>
+      <div class="btns" style="margin-top:16px"><button class="pri" type="submit">Log in</button><a class="btn" href="#reset">Forgot password?</a></div></form>
+    <div class="or">or</div><button class="gBtn" style="width:100%;justify-content:center">Continue with Google</button>
+    <p class="note">New here? <a href="#signup">Create a free account</a></p><p class="err" id="lErr"></p></div>
+  <div class="card" id="a-signup"><h2>Create your free account</h2>
+    <form id="fSign"><label class="f" for="sName">Full name</label><input type="text" id="sName" autocomplete="name" required maxlength="80">
+      <label class="f" for="sEmail">Email</label><input type="text" inputmode="email" id="sEmail" autocomplete="email" required>
+      <label class="f" for="sPass">Password (at least 8 characters)</label><input type="password" id="sPass" autocomplete="new-password" required minlength="8">
+      <div class="btns" style="margin-top:16px"><button class="pri" type="submit">Create account</button></div></form>
+    <div class="or">or</div><button class="gBtn" style="width:100%;justify-content:center">Continue with Google</button>
+    <p class="note">Already have an account? <a href="#login">Log in</a></p><p class="err" id="sErr"></p><p class="ok" id="sOk"></p></div>
+  <div class="card" id="a-reset"><h2>Reset your password</h2><p class="note">We'll email you a link to choose a new password.</p>
+    <form id="fReset"><label class="f" for="rEmail">Email</label><input type="text" inputmode="email" id="rEmail" required>
+      <div class="btns" style="margin-top:16px"><button class="pri" type="submit">Send reset link</button><a class="btn" href="#login">Back to log in</a></div></form><p class="err" id="rErr"></p><p class="ok" id="rOk"></p></div>
+  <div class="card" id="a-new-password"><h2>Choose a new password</h2>
+    <form id="fNew"><label class="f" for="nPass">New password (at least 8 characters)</label><input type="password" id="nPass" minlength="8" required autocomplete="new-password">
+      <div class="btns" style="margin-top:16px"><button class="pri" type="submit">Save new password</button></div></form><p class="err" id="nErr"></p></div>
+</div></section>
+
+<section id="v-onboard" class="view band" hidden><div class="wrap" style="max-width:760px">
+  <div class="card"><div class="empty" style="margin-bottom:12px"><img src="assets/mascot.png" alt=""><div><h2>Hi! I'm Artie.</h2><p>Tell me a little about you so I can set up your learning.</p></div></div>
+  <form id="fOnb">
+    <div class="grid"><div><label class="f" for="oName">Full name</label><input type="text" id="oName" maxlength="80" required></div><div><label class="f" for="oCountry">Country</label><input type="text" id="oCountry" maxlength="60" value="Nigeria"></div></div>
+    <label class="f" for="oLevel">English level</label><select id="oLevel"><option>Beginner</option><option>Elementary</option><option selected>Intermediate</option><option>Upper Intermediate</option><option>Advanced</option></select>
+    <label class="f">What do you want to improve? (pick any)</label><div class="chk" id="oObj"></div>
+    <div class="grid"><div><label class="f" for="oAccent">Pronunciation model</label><select id="oAccent"><option>British</option><option>American</option></select></div>
+      <div><label class="f" for="oMin">Daily learning target</label><select id="oMin"><option value="5">5 minutes</option><option value="10">10 minutes</option><option value="15" selected>15 minutes</option><option value="30">30 minutes</option><option value="60">1 hour</option></select></div></div>
+    <div class="btns" style="margin-top:18px"><button class="pri" type="submit">Save and start</button></div><p class="err" id="oErr"></p>
+  </form></div>
+</div></section>
+
+<!-- ============ APP ============ -->
+<div id="appShell" hidden>
+<header class="band top slim"><div class="wrap">
+  <div class="userbar"><span id="who"></span><button id="outBtn">Log out</button></div>
+  <div class="hero"><img class="mascot" src="assets/mascot.png" alt="Artie the mascot"><div>
+    <div class="tagline">Speak Clearly. Confidently. Every Day!</div><h1 id="greet">Welcome</h1><p class="sub" id="motto"></p>
+    <div class="pills"><span class="pill" id="pLevel"></span><span class="pill" id="pStreak"></span><span class="pill" id="pXP"></span></div></div></div>
+  <nav class="tabs" role="tablist" aria-label="Sections">
+    <button role="tab" data-v="home">Home</button><button role="tab" data-v="learn">Learn</button><button role="tab" data-v="speak">Speak</button><button role="tab" data-v="practice">Practice</button><button role="tab" data-v="course">Course</button><button role="tab" data-v="progress">Progress</button><button role="tab" data-v="profile">Profile</button><button class="kidsbtn" data-v="kids">Kids mode</button>
+  </nav>
+</div></header>
+<main>
+<!-- HOME -->
+<section class="view band" id="v-home" hidden><div class="wrap">
+  <div class="grid">
+    <div class="card full lav"><span class="eyebrow">Today's plan</span><h2 id="hPlan"></h2>
+      <div class="btns" style="margin-top:14px"><a class="btn pri" href="#learn" style="background:var(--pur);color:#fff">Learn today's word</a><a class="btn" href="#speak">Speaking challenge</a><a class="btn" href="#practice">Take a quiz</a><a class="btn" href="#course">Today's lesson</a></div></div>
+    <div class="card"><span class="eyebrow">Word of the Day</span><div class="word" id="hWord" style="font-size:40px"></div><p class="ipa" id="hIpa"></p><p id="hMean"></p></div>
+    <div class="card"><span class="eyebrow">Expression of the Day</span><h2 id="hIdiom"></h2><p id="hIdiomM" style="margin-top:6px"></p></div>
+    <div class="card"><span class="eyebrow">Pronunciation challenge</span><h3 id="hPair"></h3><p class="note">Can you hear and say the difference?</p><a class="btn" href="#speak" style="margin-top:10px">Practise</a></div>
+    <div class="card"><span class="eyebrow">Grammar tip</span><h3 id="hGram"></h3><p id="hGramT"></p></div>
+    <div class="card full"><span class="eyebrow">Speaking topic</span><h2 id="hTopic"></h2></div>
+    <div class="card full"><h3>This week</h3><p class="note">Points earned each day. The dark bar marks days you met your goal.</p><div class="chart" id="hChart"></div></div>
+  </div>
+</div></section>
+
+<!-- LEARN -->
+<section class="view band" id="v-learn" hidden><div class="wrap">
+  <div class="grid">
+    <div class="card full"><span class="eyebrow">Word of the Day</span>
+      <div class="word" id="wWord"></div><div class="ipa"><span id="wIpa"></span> · <i id="wPos"></i> · <span id="wStress"></span></div><p id="wMean" style="font-size:19px"></p>
+      <div class="btns" style="margin-top:14px"><button class="pri" id="wListen">Listen</button><button id="wSlow">Listen slowly</button><button id="wSave">Save to favourites</button><button id="wRepeat">Say it and check</button><button id="wQuiz">Quick quiz</button></div>
+      <p class="note" id="wRepeatOut"></p>
+      <div class="grid" style="margin-top:16px">
+        <div><h3>Examples</h3><ul id="wEx"></ul><h3 style="margin-top:14px">Common mistake</h3><p id="wMis"></p></div>
+        <div><h3>Synonyms</h3><div class="chips" id="wSyn"></div><h3 style="margin-top:14px">Antonyms</h3><div class="chips" id="wAnt"></div></div>
+      </div>
+      <div id="wQuizBox"></div>
+    </div>
+    <div class="card"><span class="eyebrow">Expression of the Day</span><h2 id="iExp"></h2><p id="iMean" style="margin-top:8px"></p><p style="margin-top:8px"><i id="iEx"></i></p><p class="note" id="iOrig"></p>
+      <div class="btns" style="margin-top:12px"><button id="iListen">Listen</button><button id="iSave">Save</button></div></div>
+    <div class="card"><span class="eyebrow">Grammar tip</span><h3 id="gTitle"></h3><p id="gTip"></p>
+      <div class="cmp" style="margin-top:12px"><div class="say w"><small>Not quite</small><span id="gWrong"></span></div><div class="say s"><small>Correct</small><span id="gRight"></span></div></div></div>
+    <div class="card full"><h3>My vocabulary library</h3><p class="note">Every word you have met here, with your favourites marked ★.</p>
+      <div class="grid" style="margin-top:10px"><input type="search" id="libQ" placeholder="Search words"><select id="libF"><option value="all">All words</option><option value="fav">Favourites only</option></select></div>
+      <div class="lib" id="lib"></div></div>
+  </div>
+</div></section>
+
+<!-- SPEAK -->
+<section class="view band" id="v-speak" hidden><div class="wrap">
+  <div class="card"><h2>Pronunciation Studio</h2>
+    <p class="note" style="font-size:16px">Listen, say it, and see which words came through clearly. This checks the words your device heard. It cannot measure your exact sounds or accent.</p>
+    <div class="grid" style="margin-top:12px"><div><label class="f" for="pType">Practise</label><select id="pType"><option value="word">Today's word</option><option value="pairs">Minimal pairs (sounds people mix up)</option><option value="stress">Word stress</option><option value="sent">Sentences</option><option value="own">My own text</option></select></div>
+      <div><label class="f" for="pVoice">Voice</label><select id="pVoice"><option value="en-GB">British</option><option value="en-US">American</option></select></div></div>
+    <div class="say s" style="margin-top:14px"><small id="pHint">Say this</small><div id="pTarget" style="font:800 30px 'Baloo 2',sans-serif"></div><input type="text" id="pOwn" placeholder="Type any word or sentence" hidden></div>
+    <div class="btns" style="margin-top:12px"><button class="pri" id="pPlay">Hear it</button><button id="pRec">Record and check</button><button id="pNext">Next</button></div>
+    <div class="tw" id="pResult"></div><p class="note" id="pMsg"></p><audio id="pAudio" controls hidden></audio>
+  </div>
+  <div class="card" style="margin-top:18px"><span class="eyebrow">Daily speaking challenge</span><h2 id="cTopic"></h2><p class="note" id="cPrep">Take 30 seconds to plan: your main point, one reason, one example, then your point again.</p>
+    <div class="timer"><select id="cDur" style="width:auto"><option value="30">30 seconds</option><option value="60" selected>1 minute</option><option value="120">2 minutes</option><option value="300">5 minutes</option></select>
+      <span class="clock" id="cClock">1:00</span><button class="pri" id="cGo">Start</button><button id="cStop">Stop</button></div>
+    <audio id="cAudio" controls hidden></audio>
+    <label class="f" for="cTx">What you said (filled in automatically where your browser supports it; you can also type)</label><textarea id="cTx"></textarea>
+    <div class="stats" style="margin-top:12px"><div class="stat"><b id="cWc">0</b><span>words</span></div><div class="stat"><b id="cFc">0</b><span>filler words</span></div><div class="stat"><b id="cWpm">–</b><span>words a minute</span></div><div class="stat"><b id="cRep">0</b><span>repeated words</span></div></div>
+    <div class="btns" style="margin-top:12px"><button class="pri" id="cCheck">Check and save my attempt</button></div>
+    <div class="fb" id="cFb"></div><p class="note">These are automatic checks of your words, not an AI judge of your speaking.</p>
+    <h3 style="margin-top:18px">My past attempts</h3><div class="hist" id="cHist"></div>
+  </div>
+</div></section>
+
+<!-- PRACTICE -->
+<section class="view band" id="v-practice" hidden><div class="wrap">
+  <div class="card"><h2>Quizzes</h2><p class="note" style="font-size:16px">Questions on meanings, synonyms, opposites, spelling and filling the gap, from the words you've met and saved.</p>
+    <div class="btns" style="margin-top:12px"><button class="pri" id="qGo">Start a 10-question quiz</button></div>
+    <div id="qBox" style="margin-top:8px"></div><div class="btns"><button class="pri" id="qCheck" hidden>Check my answers</button></div><div class="fb" id="qRes"></div>
+    <h3 style="margin-top:18px">Quiz history</h3><div id="qHist"></div></div>
+</div></section>
+
+<!-- COURSE -->
+<section class="view band" id="v-course" hidden><div class="wrap">
+  <div class="wave" id="wave" role="list" aria-label="Course days"></div>
+  <div class="head"><div><span class="eyebrow" id="ltag"></span><h2 id="ltitle"></h2></div>
+    <div class="btns"><a class="btn wa" id="wa" href="#" target="_blank" rel="noopener">Share on WhatsApp</a><button id="lDone">Mark done</button></div></div>
+  <div class="grid">
+    <div class="card"><h3>The idea</h3><p id="idea"></p></div><div class="card"><h3>The technique</h3><ul id="tech"></ul></div>
+    <div class="card full"><h3>Hear the difference</h3><div class="cmp"><div class="say w"><small>Weak version</small><span id="weak"></span><br><button class="tts" data-k="weak">Hear it</button></div><div class="say s"><small>Strong version</small><span id="strong"></span><br><button class="tts" data-k="strong">Hear it</button></div></div></div>
+    <div class="card"><h3>Practice drill, 10 minutes</h3><ol class="drill" id="drill"></ol><div class="timer"><span class="clock" id="dClock">10:00</span><button id="dGo">Start timer</button><button id="dReset">Reset</button></div></div>
+    <div class="card"><h3>Today's challenge</h3><p id="chal"></p><h3 style="margin-top:18px">Tonight's reflection</h3><p id="refl"></p><textarea id="rnote" placeholder="Write your answer. It is saved for you." style="margin-top:10px" maxlength="3000"></textarea><p class="note" id="rsaved"></p></div>
+  </div>
+</div></section>
+
+<!-- PROGRESS -->
+<section class="view band" id="v-progress" hidden><div class="wrap">
+  <div class="stats" id="stats"></div>
+  <div class="grid" style="margin-top:18px"><div class="card"><h3>Last 7 days</h3><div class="chart" id="pChart7"></div></div><div class="card"><h3>Last 30 days, by week</h3><div class="chart" id="pChart30" style="grid-template-columns:repeat(4,minmax(0,1fr))"></div></div></div>
+  <div class="card" style="margin-top:18px"><h3>Badges</h3><div class="badges" id="badges"></div></div>
+  <div class="card" style="margin-top:18px"><h3>Needs attention</h3><p id="attention"></p>
+    <div class="btns" style="margin-top:12px"><a class="btn wa" id="pShare" href="#" target="_blank" rel="noopener">Share my progress</a></div></div>
+</div></section>
+
+<!-- PROFILE -->
+<section class="view band" id="v-profile" hidden><div class="wrap" style="max-width:760px">
+  <div class="card"><h2>My profile</h2><p class="note" id="profEmail"></p>
+    <form id="fProf">
+      <div class="grid"><div><label class="f" for="fName">Full name</label><input type="text" id="fName" maxlength="80"></div><div><label class="f" for="fCountry">Country</label><input type="text" id="fCountry" maxlength="60"></div></div>
+      <div class="grid"><div><label class="f" for="fLevel">English level</label><select id="fLevel"><option>Beginner</option><option>Elementary</option><option>Intermediate</option><option>Upper Intermediate</option><option>Advanced</option></select></div>
+        <div><label class="f" for="fAccent">Pronunciation model</label><select id="fAccent"><option>British</option><option>American</option></select></div></div>
+      <label class="f">Learning goals</label><div class="chk" id="fObj"></div>
+      <label class="f" for="fMin">Daily target</label><select id="fMin"><option value="5">5 minutes</option><option value="10">10 minutes</option><option value="15">15 minutes</option><option value="30">30 minutes</option><option value="60">1 hour</option></select>
+      <div class="btns" style="margin-top:16px"><button class="pri" type="submit">Save changes</button><a class="btn" href="#reset" id="pwLink">Change password</a></div><p class="ok" id="fOk"></p><p class="err" id="fErr"></p>
+    </form></div>
+</div></section>
+</main>
+<footer class="band">Your voice matters. Your words matter. Make every word count.</footer>
+</div>
+
+<!-- KIDS -->
+<div id="kids" hidden>
+  <div class="kt"><img src="assets/mascot.png" alt="Artie"><span class="kstars" aria-label="Stars"><b>★</b> <span id="kStars">0</span></span><button class="kexit" id="kExit">Grown-ups: hold to exit</button></div>
+  <div class="kbody" id="kHome"><div class="kq">Hi! Let's talk!</div><div class="khome"><button class="kbig" id="kSayGo"><span>🗣️</span>Say it</button><button class="kbig" id="kFindGo"><span>👀</span>Find it</button></div></div>
+  <div class="kbody" id="kSay" hidden><button class="kpic" id="kPic" aria-label="Hear the word"></button><div class="kword" id="kWord"></div>
+    <div class="krow"><button class="kround w" id="kHome1" aria-label="Home">🏠</button><button class="kround" id="kHear" aria-label="Hear it">🔊</button><button class="kround y" id="kMic" aria-label="Say it" hidden>🎤</button><button class="kround g" id="kDid" aria-label="I said it">👍</button><button class="kround w" id="kNext" aria-label="Next">➡️</button></div><div class="khint" id="kHint"></div></div>
+  <div class="kbody" id="kFind" hidden><div class="kq" id="kQ"></div><div class="kchoices" id="kChoices"></div>
+    <div class="krow"><button class="kround w" id="kHome2" aria-label="Home">🏠</button><button class="kround" id="kAgain" aria-label="Hear again">🔊</button><button class="kround w" id="kNext2" aria-label="Next">➡️</button></div></div>
+</div>
+<div class="kparty" id="kParty" hidden><span>★</span></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="js/course.js"></script>
+<script src="js/words.js"></script>
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+</body></html>
